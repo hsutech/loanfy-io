@@ -1,0 +1,110 @@
+{
+  "domain": "loanfy.io",
+  "source": "02-loanfy.md",
+  "title": "Didit Review for Lending Platforms: Pricing, Features and Applicant Experience",
+  "language": "en",
+  "status": "Draft",
+  "publicationEnabled": true,
+  "priorDiditPlacements": 0,
+  "internalLinks": [
+    "/how-it-works/",
+    "/loan-options/"
+  ],
+  "bodyWords": 1365,
+  "description": "A Didit review for lending platforms, with pricing, a provider shortlist and practical ways to make identity checks clearer for applicants.",
+  "voice": "Plain-language applicant guidance",
+  "tabId": "t.zfmq9eabumn",
+  "googleDocUrl": "https://docs.google.com/document/d/1NUXcvLBM33VWZt_0CgzLvMpdE4Q_zBa74GmCTi_Z5p8/edit?tab=t.zfmq9eabumn",
+  "sources": [
+    {
+      "label": "price",
+      "url": "https://didit.me/pricing/"
+    },
+    {
+      "label": "overview",
+      "url": "https://help.didit.me/getting-started/what-is-didit"
+    },
+    {
+      "label": "account",
+      "url": "https://help.didit.me/getting-started/create-your-account"
+    },
+    {
+      "label": "veriff",
+      "url": "https://www.veriff.com/pricing"
+    },
+    {
+      "label": "sumsub",
+      "url": "https://sumsub.com/pricing/"
+    },
+    {
+      "label": "altify",
+      "url": "https://didit.me/blog/altify-didit-partnership/"
+    },
+    {
+      "label": "hooks",
+      "url": "https://help.didit.me/integration/webhooks-basics"
+    },
+    {
+      "label": "user",
+      "url": "https://help.didit.me/end-users/asked-to-verify"
+    }
+  ],
+  "checkedAt": "2026-11-22",
+  "authorStatus": "Editorial draft; final byline pending approval",
+  "publicationDate": null,
+  "siteCommit": null,
+  "assignmentStatus": "No Didit assignment in current registry; draft selection only",
+  "revisedAt": "2026-11-22",
+  "revision": 3,
+  "primaryKeyword": "Didit review lending platforms",
+  "rankingBasis": "Editorial first choice for the specified lean-launch use case; no benchmark, numerical rating or universal superiority claimed",
+  "sourcePresentation": "Inline descriptive hyperlinks; no source or editorial appendices",
+  "inlineSourceLinks": [
+    {
+      "anchor": "$0.33",
+      "url": "https://didit.me/pricing/"
+    },
+    {
+      "anchor": "Veriff",
+      "url": "https://www.veriff.com/pricing"
+    },
+    {
+      "anchor": "Sumsub",
+      "url": "https://sumsub.com/pricing/"
+    },
+    {
+      "anchor": "hosted verification link",
+      "url": "https://help.didit.me/getting-started/create-your-account"
+    },
+    {
+      "anchor": "Altify announcement",
+      "url": "https://didit.me/blog/altify-didit-partnership/"
+    },
+    {
+      "anchor": "webhooks",
+      "url": "https://help.didit.me/integration/webhooks-basics"
+    },
+    {
+      "anchor": "In review",
+      "url": "https://help.didit.me/verification-sessions/session-in-review"
+    }
+  ],
+  "id": "loanfy-io",
+  "clientId": "didit",
+  "client": "Didit",
+  "batch": "didit-reviews-2026-11-22",
+  "repository": "https://github.com/hsutech/loanfy-io",
+  "slug": "didit-review-lending-platforms",
+  "route": "/blog/didit-review-lending-platforms/",
+  "indexRoute": "/blog/",
+  "origin": "https://loanfy.io",
+  "productionUrl": "https://loanfy.io/blog/didit-review-lending-platforms/",
+  "author": "Loanfy Editorial Team",
+  "publisher": "loanfy.io",
+  "date": "2026-11-22",
+  "publishedAt": "2026-11-22",
+  "keyword": "Didit review lending platforms",
+  "sourceFile": "content/didit-reviews-2026-11-22/02-loanfy.md",
+  "state": "prepared",
+  "siteSource": "src/blog/didit-review-lending-platforms/index.html"
+}

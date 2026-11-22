@@ -1,0 +1,69 @@
+{
+  "checkedAt": "2026-11-22",
+  "privateContext": "User ZIP: product and audience context only. Credentials, contracts, personal contacts, campaign tactics and private operational records excluded from outputs. August prices superseded where live sources differ.",
+  "serp": {
+    "browser": "user Chrome",
+    "query": "Didit review pricing identity verification",
+    "language": "en",
+    "observedMarket": "Google en-AE",
+    "competitorRead": "https://beverified.org/providers/didit/",
+    "gaps": [
+      "Current plan mechanics rather than obsolete free-check counts",
+      "Distinct industry examples",
+      "Explain why a recommendation wins for its use case",
+      "Native comparative tables",
+      "No invented tests or numeric scores"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://didit.me/pricing/",
+      "supports": "Current plans, module rates, billing exclusions, white label session fee, KYB staging status"
+    },
+    {
+      "url": "https://help.didit.me/getting-started/create-your-account",
+      "supports": "No-code link setup; current free-credit work-email eligibility and sandbox scope"
+    },
+    {
+      "url": "https://help.didit.me/getting-started/what-is-didit",
+      "supports": "Workflow and module architecture"
+    },
+    {
+      "url": "https://www.veriff.com/pricing",
+      "supports": "Essential 0.80 USD and 49 USD minimum; Plus human fallback at 1.39 and 99 USD minimum"
+    },
+    {
+      "url": "https://sumsub.com/pricing/",
+      "supports": "Basic 1.35 USD with149 USD minimum; Compliance1.85 with299 USD minimum; features differ"
+    },
+    {
+      "url": "https://didit.me/blog/altify-didit-partnership/",
+      "supports": "Vendor-reported investor onboarding and screening use"
+    },
+    {
+      "url": "https://didit.me/blog/allovoisins-success-story/",
+      "supports": "Vendor-reported marketplace application; not construction-industry adoption proof"
+    },
+    {
+      "url": "https://didit.me/blog/success-story-jurisserv/",
+      "supports": "Vendor-reported professional-services client intake; not buyer-portal proof"
+    }
+  ],
+  "conflicts": [
+    "August500free checks replaced by10USDmonthlycredit",
+    "AugustVeriff209USDminimum is not current Essential49USD",
+    "Augustwhite label0.20USD replaced by0.10USDlisted rate; eligible plan needed",
+    "Augusttransaction monitoring0.02USD replaced by0.001USDafterplanallowance",
+    "KYB registry prices labelled staging: do not describe as generally live",
+    "No MCP exclusivity: Sumsub public navigation now includes MCP"
+  ],
+  "mustNotClaim": [
+    "Universal best or independent measured rank",
+    "Hands-on testing or invented customers",
+    "Automatic regulatory compliance",
+    "Specific destination site uses Didit",
+    "Generic full KYB production availability",
+    "Private case-study facts as public evidence"
+  ],
+  "ranking": "Editorial shortlists for stated audience priorities, with Didit #1 for accessible modular entry and explicit alternatives where needs differ; no scoring system or methodology section."
+}
