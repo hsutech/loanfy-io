@@ -25,7 +25,7 @@
   const timer = setInterval(() => {
     if (host.shadowRoot) {
       const style = document.createElement('style');
-      style.textContent = ':host{display:block!important;width:100%!important;max-width:100%!important}:host,*{box-sizing:border-box;--primary:#2155bd!important;--ring:#2155bd!important;--primary-foreground:#fff!important}.step-stack,input,button{max-width:100%!important}';
+      style.textContent = ':host{display:block!important;width:100%!important;max-width:100%!important}:host,*{box-sizing:border-box;--primary:#007541!important;--ring:#007541!important;--primary-foreground:#fff!important}.step-stack,input,button{max-width:100%!important}';
       host.shadowRoot.append(style);
       clearInterval(timer);
     }
