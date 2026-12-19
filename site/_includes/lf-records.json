@@ -1,0 +1,1046 @@
+[
+  {
+    "name": "Sky Trail Cash",
+    "slug": "sky-trail-cash",
+    "mode": "short-term",
+    "angle": "short-term borrowing, lender status, jurisdiction, and the full repayment amount",
+    "relatedSlugs": [
+      "better-day-loans",
+      "dollar-hand",
+      "1st-choice-money-center",
+      "ace-cash-express"
+    ]
+  },
+  {
+    "name": "Better Day Loans",
+    "slug": "better-day-loans",
+    "mode": "short-term",
+    "angle": "cost transparency, repayment frequency, and lower-cost emergency routes",
+    "relatedSlugs": [
+      "dollar-hand",
+      "1st-choice-money-center",
+      "ace-cash-express",
+      "net-pay-advance"
+    ]
+  },
+  {
+    "name": "FinWise",
+    "slug": "finwise",
+    "mode": "installment",
+    "angle": "bank involvement, origination structure, servicing, and personalized terms",
+    "relatedSlugs": [
+      "avant",
+      "avio-credit",
+      "fig-loans",
+      "verge-credit"
+    ]
+  },
+  {
+    "name": "United Finance",
+    "slug": "united-finance",
+    "mode": "installment",
+    "angle": "branch-based service, online convenience, collateral, and total cost",
+    "relatedSlugs": [
+      "avio-credit",
+      "fig-loans",
+      "verge-credit",
+      "loannow"
+    ]
+  },
+  {
+    "name": "Dollar Hand",
+    "slug": "dollar-hand",
+    "mode": "short-term",
+    "angle": "whether the website is a lender or matching service, data sharing, and offer terms",
+    "relatedSlugs": [
+      "net-pay-advance",
+      "spotloan",
+      "target-cash-now",
+      "check-city"
+    ]
+  },
+  {
+    "name": "Netspend",
+    "slug": "netspend",
+    "mode": "fintech",
+    "angle": "the difference between prepaid-account features, advances, and a conventional loan",
+    "relatedSlugs": [
+      "kashable",
+      "solo-funds",
+      "gerald",
+      "bmg-money"
+    ]
+  },
+  {
+    "name": "1st Choice Money Center",
+    "slug": "1st-choice-money-center",
+    "mode": "short-term",
+    "angle": "storefront products, collateral risk, repayment timing, and state availability",
+    "relatedSlugs": [
+      "target-cash-now",
+      "check-city",
+      "boost-finance",
+      "simple-fast-loans"
+    ]
+  },
+  {
+    "name": "ACE Cash Express",
+    "slug": "ace-cash-express",
+    "mode": "short-term",
+    "angle": "storefront and online products, fees, due dates, and installment alternatives",
+    "relatedSlugs": [
+      "check-city",
+      "boost-finance",
+      "simple-fast-loans",
+      "minto-money"
+    ]
+  },
+  {
+    "name": "OneBlinc",
+    "slug": "oneblinc",
+    "mode": "fintech",
+    "angle": "payroll-linked repayment, employer access, cash-flow fit, and portability",
+    "relatedSlugs": [
+      "bmg-money",
+      "possible-finance",
+      "workplace-credit",
+      "netspend"
+    ]
+  },
+  {
+    "name": "SeedFi",
+    "slug": "seedfi",
+    "mode": "fintech",
+    "angle": "current product availability, credit-building goals, access to funds, and substitutes",
+    "relatedSlugs": [
+      "possible-finance",
+      "workplace-credit",
+      "netspend",
+      "oneblinc"
+    ]
+  },
+  {
+    "name": "Net Pay Advance",
+    "slug": "net-pay-advance",
+    "mode": "short-term",
+    "angle": "small-dollar cost, payment schedule, renewals, and bank or credit-union options",
+    "relatedSlugs": [
+      "minto-money",
+      "loan-ridge",
+      "money-stash",
+      "mobiloans"
+    ]
+  },
+  {
+    "name": "OppLoans",
+    "slug": "opploans",
+    "mode": "installment",
+    "angle": "installment structure, bank-partner disclosures, credit reporting, and total repayment",
+    "relatedSlugs": [
+      "netcredit",
+      "creditninja",
+      "onemain-financial",
+      "world-finance"
+    ]
+  },
+  {
+    "name": "Avant",
+    "slug": "avant",
+    "mode": "installment",
+    "angle": "prequalification, origination fees, term length, and monthly affordability",
+    "relatedSlugs": [
+      "creditninja",
+      "onemain-financial",
+      "world-finance",
+      "best-egg"
+    ]
+  },
+  {
+    "name": "Spotloan",
+    "slug": "spotloan",
+    "mode": "short-term",
+    "angle": "jurisdiction, installment cost, payment frequency, and less expensive alternatives",
+    "relatedSlugs": [
+      "mobiloans",
+      "zocaloans",
+      "makwa-finance",
+      "maxlend"
+    ]
+  },
+  {
+    "name": "Avio Credit",
+    "slug": "avio-credit",
+    "mode": "installment",
+    "angle": "loan structure, eligibility, funding claims, fees, and state-specific terms",
+    "relatedSlugs": [
+      "world-finance",
+      "best-egg",
+      "oportun",
+      "rocket-loans"
+    ]
+  },
+  {
+    "name": "Fig Loans",
+    "slug": "fig-loans",
+    "mode": "installment",
+    "angle": "small-dollar installment borrowing, credit reporting, availability, and payment size",
+    "relatedSlugs": [
+      "best-egg",
+      "oportun",
+      "rocket-loans",
+      "finwise"
+    ]
+  },
+  {
+    "name": "Target Cash Now",
+    "slug": "target-cash-now",
+    "mode": "short-term",
+    "angle": "jurisdiction, repayment schedule, borrowing cost, and dispute provisions",
+    "relatedSlugs": [
+      "maxlend",
+      "little-lake-lending",
+      "cash-central",
+      "redwood-coast-finance"
+    ]
+  },
+  {
+    "name": "Verge Credit",
+    "slug": "verge-credit",
+    "mode": "installment",
+    "angle": "product type, draw or origination costs, recurring access, and payoff mechanics",
+    "relatedSlugs": [
+      "rocket-loans",
+      "finwise",
+      "united-finance",
+      "opploans"
+    ]
+  },
+  {
+    "name": "Check City",
+    "slug": "check-city",
+    "mode": "short-term",
+    "angle": "state-by-state products, storefront convenience, due dates, and alternatives",
+    "relatedSlugs": [
+      "cash-central",
+      "redwood-coast-finance",
+      "rescue-bucks",
+      "crane-finance"
+    ]
+  },
+  {
+    "name": "LendingTree",
+    "slug": "lending-tree",
+    "mode": "marketplace",
+    "angle": "marketplace coverage, partner compensation, data sharing, and comparing actual offers",
+    "relatedSlugs": [
+      "upstart",
+      "enable-loans",
+      "lending-club",
+      "acorn-finance"
+    ]
+  },
+  {
+    "name": "Boost Finance",
+    "slug": "boost-finance",
+    "mode": "short-term",
+    "angle": "provider identity, jurisdiction, repayment cost, and emergency alternatives",
+    "relatedSlugs": [
+      "rescue-bucks",
+      "crane-finance",
+      "credit-cube",
+      "cashnetusa"
+    ]
+  },
+  {
+    "name": "Simple Fast Loans",
+    "slug": "simple-fast-loans",
+    "mode": "short-term",
+    "angle": "speed versus price, product availability, payment frequency, and state rules",
+    "relatedSlugs": [
+      "crane-finance",
+      "credit-cube",
+      "cashnetusa",
+      "bright-lending"
+    ]
+  },
+  {
+    "name": "Minto Money",
+    "slug": "minto-money",
+    "mode": "short-term",
+    "angle": "jurisdiction, installment pricing, automatic payments, and lower-cost options",
+    "relatedSlugs": [
+      "credit-cube",
+      "cashnetusa",
+      "bright-lending",
+      "moneykey"
+    ]
+  },
+  {
+    "name": "LoanNow",
+    "slug": "loannow",
+    "mode": "installment",
+    "angle": "current availability, underwriting, fees, payment flexibility, and substitutes",
+    "relatedSlugs": [
+      "fig-loans",
+      "verge-credit",
+      "prosper",
+      "illinois-lending"
+    ]
+  },
+  {
+    "name": "1F Cash Advance",
+    "slug": "1f-cash-advance",
+    "mode": "marketplace",
+    "angle": "lender-versus-lead-generator status, network sharing, consent, and offer review",
+    "relatedSlugs": [
+      "lending-tree",
+      "coffee-break-loans",
+      "slick-cash-loans",
+      "upstart"
+    ]
+  },
+  {
+    "name": "MoneyLion",
+    "slug": "moneylion",
+    "mode": "fintech",
+    "angle": "membership, advances, tips or expedited fees, banking features, and borrowing alternatives",
+    "relatedSlugs": [
+      "elastic",
+      "viva-finance",
+      "kashable",
+      "solo-funds"
+    ]
+  },
+  {
+    "name": "Loan Ridge",
+    "slug": "loan-ridge",
+    "mode": "short-term",
+    "angle": "provider status, jurisdiction, loan cost, repayment dates, and affordability",
+    "relatedSlugs": [
+      "big-picture-loans",
+      "ascend",
+      "lendumo",
+      "advance-america"
+    ]
+  },
+  {
+    "name": "Money Stash",
+    "slug": "money-stash",
+    "mode": "short-term",
+    "angle": "product identity, short-term cost, authorization language, and alternatives",
+    "relatedSlugs": [
+      "ascend",
+      "lendumo",
+      "advance-america",
+      "first-loan"
+    ]
+  },
+  {
+    "name": "Coffee Break Loans",
+    "slug": "coffee-break-loans",
+    "mode": "marketplace",
+    "angle": "matching-service disclosures, marketing consent, partner terms, and privacy",
+    "relatedSlugs": [
+      "enable-loans",
+      "lending-club",
+      "acorn-finance",
+      "credible"
+    ]
+  },
+  {
+    "name": "Slick Cash Loans",
+    "slug": "slick-cash-loans",
+    "mode": "marketplace",
+    "angle": "lead-generation status, network breadth, data use, and the lender's final agreement",
+    "relatedSlugs": [
+      "lending-club",
+      "acorn-finance",
+      "credible",
+      "lending-tree"
+    ]
+  },
+  {
+    "name": "Prosper",
+    "slug": "prosper",
+    "mode": "installment",
+    "angle": "platform structure, origination fees, investor or bank involvement, and net proceeds",
+    "relatedSlugs": [
+      "creditninja",
+      "onemain-financial",
+      "world-finance",
+      "best-egg"
+    ]
+  },
+  {
+    "name": "Illinois Lending",
+    "slug": "illinois-lending",
+    "mode": "installment",
+    "angle": "license verification, local availability, installment terms, and total repayment",
+    "relatedSlugs": [
+      "onemain-financial",
+      "world-finance",
+      "best-egg",
+      "oportun"
+    ]
+  },
+  {
+    "name": "Upstart",
+    "slug": "upstart",
+    "mode": "marketplace",
+    "angle": "platform and bank roles, model-based underwriting, fees, and offer comparison",
+    "relatedSlugs": [
+      "lending-tree",
+      "1f-cash-advance",
+      "coffee-break-loans",
+      "slick-cash-loans"
+    ]
+  },
+  {
+    "name": "Blue Eagle Credit Union",
+    "slug": "blue-eagle-credit-union",
+    "mode": "credit-union",
+    "angle": "membership eligibility, relationship pricing, secured options, and funding timing",
+    "relatedSlugs": [
+      "premier-america",
+      "onemain-financial",
+      "upgrade",
+      "best-egg"
+    ]
+  },
+  {
+    "name": "Mobiloans",
+    "slug": "mobiloans",
+    "mode": "short-term",
+    "angle": "line-of-credit mechanics, draw fees, minimum payments, jurisdiction, and payoff speed",
+    "relatedSlugs": [
+      "king-of-kash",
+      "balance-credit",
+      "speedy-cash",
+      "lendup"
+    ]
+  },
+  {
+    "name": "Upgrade",
+    "slug": "upgrade",
+    "mode": "installment",
+    "angle": "product mix, origination fees, discounts, direct payoff options, and net proceeds",
+    "relatedSlugs": [
+      "rocket-loans",
+      "finwise",
+      "united-finance",
+      "opploans"
+    ]
+  },
+  {
+    "name": "ZocaLoans",
+    "slug": "zocaloans",
+    "mode": "short-term",
+    "angle": "jurisdiction, installment cost, automatic debit, and non-loan alternatives",
+    "relatedSlugs": [
+      "speedy-cash",
+      "lendup",
+      "xact",
+      "rise-credit"
+    ]
+  },
+  {
+    "name": "Lendly",
+    "slug": "lendly",
+    "mode": "installment",
+    "angle": "income verification, repayment channel, state access, and total borrowing cost",
+    "relatedSlugs": [
+      "united-finance",
+      "opploans",
+      "avant",
+      "avio-credit"
+    ]
+  },
+  {
+    "name": "Makwa Finance",
+    "slug": "makwa-finance",
+    "mode": "short-term",
+    "angle": "jurisdiction, payment frequency, dispute terms, and conventional alternatives",
+    "relatedSlugs": [
+      "xact",
+      "rise-credit",
+      "sunshine-loans",
+      "plain-green"
+    ]
+  },
+  {
+    "name": "MaxLend",
+    "slug": "maxlend",
+    "mode": "short-term",
+    "angle": "jurisdiction, loyalty messaging, installment price, and early-payoff questions",
+    "relatedSlugs": [
+      "rise-credit",
+      "sunshine-loans",
+      "plain-green",
+      "sky-trail-cash"
+    ]
+  },
+  {
+    "name": "Little Lake Lending",
+    "slug": "little-lake-lending",
+    "mode": "short-term",
+    "angle": "provider identity, jurisdiction, repayment cost, and state-licensed substitutes",
+    "relatedSlugs": [
+      "sunshine-loans",
+      "plain-green",
+      "sky-trail-cash",
+      "better-day-loans"
+    ]
+  },
+  {
+    "name": "TitleMax",
+    "slug": "titlemax",
+    "mode": "title",
+    "angle": "vehicle-title collateral, repossession risk, valuation, renewals, and unsecured options",
+    "relatedSlugs": [
+      "onemain-financial",
+      "world-finance",
+      "upgrade",
+      "best-egg"
+    ]
+  },
+  {
+    "name": "Cash Central",
+    "slug": "cash-central",
+    "mode": "short-term",
+    "angle": "current availability, state product differences, payment schedule, and fees",
+    "relatedSlugs": [
+      "sky-trail-cash",
+      "better-day-loans",
+      "dollar-hand",
+      "1st-choice-money-center"
+    ]
+  },
+  {
+    "name": "Elastic",
+    "slug": "elastic",
+    "mode": "fintech",
+    "angle": "line-of-credit access, cash-advance fees, minimum payments, and repeated-draw cost",
+    "relatedSlugs": [
+      "workplace-credit",
+      "netspend",
+      "oneblinc",
+      "seedfi"
+    ]
+  },
+  {
+    "name": "Viva Finance",
+    "slug": "viva-finance",
+    "mode": "fintech",
+    "angle": "employment-based underwriting, payroll repayment, employer access, and affordability",
+    "relatedSlugs": [
+      "netspend",
+      "oneblinc",
+      "seedfi",
+      "moneylion"
+    ]
+  },
+  {
+    "name": "Redwood Coast Finance",
+    "slug": "redwood-coast-finance",
+    "mode": "short-term",
+    "angle": "provider status, jurisdiction, installment price, and dispute resolution",
+    "relatedSlugs": [
+      "1st-choice-money-center",
+      "ace-cash-express",
+      "net-pay-advance",
+      "spotloan"
+    ]
+  },
+  {
+    "name": "Kashable",
+    "slug": "kashable",
+    "mode": "fintech",
+    "angle": "employer eligibility, payroll deductions, job changes, and comparison with open-market loans",
+    "relatedSlugs": [
+      "seedfi",
+      "moneylion",
+      "elastic",
+      "viva-finance"
+    ]
+  },
+  {
+    "name": "Rescue Bucks",
+    "slug": "rescue-bucks",
+    "mode": "short-term",
+    "angle": "provider identity, jurisdiction, repayment dates, and total amount owed",
+    "relatedSlugs": [
+      "net-pay-advance",
+      "spotloan",
+      "target-cash-now",
+      "check-city"
+    ]
+  },
+  {
+    "name": "Crane Finance",
+    "slug": "crane-finance",
+    "mode": "short-term",
+    "angle": "jurisdiction, installment structure, payment authorization, and alternatives",
+    "relatedSlugs": [
+      "spotloan",
+      "target-cash-now",
+      "check-city",
+      "boost-finance"
+    ]
+  },
+  {
+    "name": "Credit Cube",
+    "slug": "credit-cube",
+    "mode": "short-term",
+    "angle": "provider status, jurisdiction, payment frequency, and the effect of refinancing",
+    "relatedSlugs": [
+      "target-cash-now",
+      "check-city",
+      "boost-finance",
+      "simple-fast-loans"
+    ]
+  },
+  {
+    "name": "CashNetUSA",
+    "slug": "cashnetusa",
+    "mode": "short-term",
+    "angle": "state-specific product type, fees, line-versus-installment mechanics, and affordability",
+    "relatedSlugs": [
+      "check-city",
+      "boost-finance",
+      "simple-fast-loans",
+      "minto-money"
+    ]
+  },
+  {
+    "name": "NetCredit",
+    "slug": "netcredit",
+    "mode": "installment",
+    "angle": "loan or line-of-credit structure, origination costs, credit reporting, and total repayment",
+    "relatedSlugs": [
+      "best-egg",
+      "oportun",
+      "rocket-loans",
+      "finwise"
+    ]
+  },
+  {
+    "name": "Bright Lending",
+    "slug": "bright-lending",
+    "mode": "short-term",
+    "angle": "jurisdiction, installment pricing, due dates, and community alternatives",
+    "relatedSlugs": [
+      "simple-fast-loans",
+      "minto-money",
+      "loan-ridge",
+      "money-stash"
+    ]
+  },
+  {
+    "name": "MoneyKey",
+    "slug": "moneykey",
+    "mode": "short-term",
+    "angle": "state product differences, line-of-credit fees, payment timing, and repeat borrowing",
+    "relatedSlugs": [
+      "minto-money",
+      "loan-ridge",
+      "money-stash",
+      "mobiloans"
+    ]
+  },
+  {
+    "name": "Big Picture Loans",
+    "slug": "big-picture-loans",
+    "mode": "short-term",
+    "angle": "jurisdiction, installment cost, refinancing, and less expensive emergency routes",
+    "relatedSlugs": [
+      "loan-ridge",
+      "money-stash",
+      "mobiloans",
+      "zocaloans"
+    ]
+  },
+  {
+    "name": "Ascend",
+    "slug": "ascend",
+    "mode": "short-term",
+    "angle": "the exact provider and product, jurisdiction, total cost, and current availability",
+    "relatedSlugs": [
+      "money-stash",
+      "mobiloans",
+      "zocaloans",
+      "makwa-finance"
+    ]
+  },
+  {
+    "name": "Lendumo",
+    "slug": "lendumo",
+    "mode": "short-term",
+    "angle": "jurisdiction, installment pricing, automatic payment terms, and payoff options",
+    "relatedSlugs": [
+      "mobiloans",
+      "zocaloans",
+      "makwa-finance",
+      "maxlend"
+    ]
+  },
+  {
+    "name": "Solo Funds",
+    "slug": "solo-funds",
+    "mode": "fintech",
+    "angle": "peer funding, optional payments or fees, late consequences, and platform rules",
+    "relatedSlugs": [
+      "seedfi",
+      "moneylion",
+      "elastic",
+      "viva-finance"
+    ]
+  },
+  {
+    "name": "Advance America",
+    "slug": "advance-america",
+    "mode": "short-term",
+    "angle": "storefront and online products, state law, payment dates, and installment alternatives",
+    "relatedSlugs": [
+      "makwa-finance",
+      "maxlend",
+      "little-lake-lending",
+      "cash-central"
+    ]
+  },
+  {
+    "name": "CreditNinja",
+    "slug": "creditninja",
+    "mode": "installment",
+    "angle": "direct-lender or bank-partner roles, current pricing, eligibility, and competing pathways",
+    "relatedSlugs": [
+      "fig-loans",
+      "verge-credit",
+      "loannow",
+      "prosper"
+    ]
+  },
+  {
+    "name": "First Loan",
+    "slug": "first-loan",
+    "mode": "short-term",
+    "angle": "provider identity, jurisdiction, installment price, and safer fallback options",
+    "relatedSlugs": [
+      "little-lake-lending",
+      "cash-central",
+      "redwood-coast-finance",
+      "rescue-bucks"
+    ]
+  },
+  {
+    "name": "Gerald",
+    "slug": "gerald",
+    "mode": "fintech",
+    "angle": "membership or subscription cost, advance access, bill-pay features, and timing",
+    "relatedSlugs": [
+      "kashable",
+      "solo-funds",
+      "bmg-money",
+      "possible-finance"
+    ]
+  },
+  {
+    "name": "OneMain Financial",
+    "slug": "onemain-financial",
+    "mode": "installment",
+    "angle": "branch support, secured versus unsecured terms, origination fees, and funding",
+    "relatedSlugs": [
+      "prosper",
+      "illinois-lending",
+      "upgrade",
+      "lendly"
+    ]
+  },
+  {
+    "name": "Enable Loans",
+    "slug": "enable-loans",
+    "mode": "marketplace",
+    "angle": "provider identity, lender-versus-marketplace status, data sharing, and final offer terms",
+    "relatedSlugs": [
+      "credible",
+      "lending-tree",
+      "1f-cash-advance",
+      "coffee-break-loans"
+    ]
+  },
+  {
+    "name": "BMG Money",
+    "slug": "bmg-money",
+    "mode": "fintech",
+    "angle": "employment eligibility, payroll or allotment repayment, job changes, and total cost",
+    "relatedSlugs": [
+      "possible-finance",
+      "workplace-credit",
+      "netspend",
+      "oneblinc"
+    ]
+  },
+  {
+    "name": "My Quick Wallet",
+    "slug": "my-quick-wallet",
+    "mode": "short-term",
+    "angle": "provider identity, licensing or jurisdiction, payment schedule, and alternatives",
+    "relatedSlugs": [
+      "credit-cube",
+      "cashnetusa",
+      "bright-lending",
+      "moneykey"
+    ]
+  },
+  {
+    "name": "LendingClub",
+    "slug": "lending-club",
+    "mode": "marketplace",
+    "angle": "bank and platform roles, origination fees, direct creditor payments, and net proceeds",
+    "relatedSlugs": [
+      "coffee-break-loans",
+      "slick-cash-loans",
+      "upstart",
+      "enable-loans"
+    ]
+  },
+  {
+    "name": "Uprova",
+    "slug": "uprova",
+    "mode": "short-term",
+    "angle": "jurisdiction, installment cost, automatic debits, and early payoff",
+    "relatedSlugs": [
+      "bright-lending",
+      "moneykey",
+      "big-picture-loans",
+      "ascend"
+    ]
+  },
+  {
+    "name": "Minute Loan Center",
+    "slug": "minute-loan-center",
+    "mode": "short-term",
+    "angle": "storefront access, state-specific products, collateral, and payment timing",
+    "relatedSlugs": [
+      "moneykey",
+      "big-picture-loans",
+      "ascend",
+      "lendumo"
+    ]
+  },
+  {
+    "name": "King of Kash",
+    "slug": "king-of-kash",
+    "mode": "short-term",
+    "angle": "provider identity, jurisdiction, installment price, and repayment frequency",
+    "relatedSlugs": [
+      "big-picture-loans",
+      "ascend",
+      "lendumo",
+      "advance-america"
+    ]
+  },
+  {
+    "name": "World Finance",
+    "slug": "world-finance",
+    "mode": "installment",
+    "angle": "branch service, secured terms, ancillary products, fees, and monthly payment",
+    "relatedSlugs": [
+      "oportun",
+      "rocket-loans",
+      "finwise",
+      "united-finance"
+    ]
+  },
+  {
+    "name": "Balance Credit",
+    "slug": "balance-credit",
+    "mode": "short-term",
+    "angle": "installment or line-of-credit mechanics, fees, state access, and payoff strategy",
+    "relatedSlugs": [
+      "lendumo",
+      "advance-america",
+      "first-loan",
+      "my-quick-wallet"
+    ]
+  },
+  {
+    "name": "Speedy Cash",
+    "slug": "speedy-cash",
+    "mode": "short-term",
+    "angle": "storefront and online products, state differences, due dates, and total cost",
+    "relatedSlugs": [
+      "advance-america",
+      "first-loan",
+      "my-quick-wallet",
+      "uprova"
+    ]
+  },
+  {
+    "name": "Possible Finance",
+    "slug": "possible-finance",
+    "mode": "fintech",
+    "angle": "app-based installments, payment scheduling, credit reporting, and alternatives",
+    "relatedSlugs": [
+      "solo-funds",
+      "gerald",
+      "bmg-money",
+      "workplace-credit"
+    ]
+  },
+  {
+    "name": "Best Egg",
+    "slug": "best-egg",
+    "mode": "installment",
+    "angle": "origination fees, net proceeds, secured options, term length, and total interest",
+    "relatedSlugs": [
+      "opploans",
+      "avant",
+      "avio-credit",
+      "fig-loans"
+    ]
+  },
+  {
+    "name": "LendUp",
+    "slug": "lendup",
+    "mode": "short-term",
+    "angle": "current availability, successor products, stale third-party pages, and live alternatives",
+    "relatedSlugs": [
+      "uprova",
+      "minute-loan-center",
+      "king-of-kash",
+      "balance-credit"
+    ]
+  },
+  {
+    "name": "Xact",
+    "slug": "xact",
+    "mode": "short-term",
+    "angle": "the exact provider, jurisdiction, product structure, and total repayment",
+    "relatedSlugs": [
+      "minute-loan-center",
+      "king-of-kash",
+      "balance-credit",
+      "speedy-cash"
+    ]
+  },
+  {
+    "name": "Acorn Finance",
+    "slug": "acorn-finance",
+    "mode": "marketplace",
+    "angle": "marketplace partners, contractor context, data sharing, and comparing offers",
+    "relatedSlugs": [
+      "enable-loans",
+      "lending-club",
+      "credible",
+      "lending-tree"
+    ]
+  },
+  {
+    "name": "RISE Credit",
+    "slug": "rise-credit",
+    "mode": "short-term",
+    "angle": "installment cost, state availability, credit tools, payment flexibility, and alternatives",
+    "relatedSlugs": [
+      "balance-credit",
+      "speedy-cash",
+      "lendup",
+      "xact"
+    ]
+  },
+  {
+    "name": "Sunshine Loans",
+    "slug": "sunshine-loans",
+    "mode": "short-term",
+    "angle": "provider identity, state availability, repayment schedule, and total cost",
+    "relatedSlugs": [
+      "speedy-cash",
+      "lendup",
+      "xact",
+      "rise-credit"
+    ]
+  },
+  {
+    "name": "Premier America",
+    "slug": "premier-america",
+    "mode": "credit-union",
+    "angle": "membership, relationship requirements, secured borrowing, and funding timing",
+    "relatedSlugs": [
+      "blue-eagle-credit-union",
+      "onemain-financial",
+      "upgrade",
+      "best-egg"
+    ]
+  },
+  {
+    "name": "Prodigy Finance",
+    "slug": "prodigy-finance",
+    "mode": "education",
+    "angle": "eligible schools and programs, currency risk, international repayment, and education-specific options",
+    "relatedSlugs": [
+      "credible",
+      "lending-tree",
+      "upstart",
+      "prosper"
+    ]
+  },
+  {
+    "name": "Credible",
+    "slug": "credible",
+    "mode": "marketplace",
+    "angle": "marketplace coverage, partner relationships, prequalification, and final lender terms",
+    "relatedSlugs": [
+      "coffee-break-loans",
+      "slick-cash-loans",
+      "upstart",
+      "enable-loans"
+    ]
+  },
+  {
+    "name": "Oportun",
+    "slug": "oportun",
+    "mode": "installment",
+    "angle": "eligibility, secured or unsecured structure, fees, payment reporting, and branch access",
+    "relatedSlugs": [
+      "lendly",
+      "netcredit",
+      "creditninja",
+      "onemain-financial"
+    ]
+  },
+  {
+    "name": "Rocket Loans",
+    "slug": "rocket-loans",
+    "mode": "installment",
+    "angle": "origination fees, rate discounts, funding claims, term options, and net proceeds",
+    "relatedSlugs": [
+      "netcredit",
+      "creditninja",
+      "onemain-financial",
+      "world-finance"
+    ]
+  },
+  {
+    "name": "Workplace Credit",
+    "slug": "workplace-credit",
+    "mode": "fintech",
+    "angle": "employer access, payroll deductions, job changes, privacy, and open-market options",
+    "relatedSlugs": [
+      "gerald",
+      "bmg-money",
+      "possible-finance",
+      "netspend"
+    ]
+  },
+  {
+    "name": "Plain Green",
+    "slug": "plain-green",
+    "mode": "short-term",
+    "angle": "jurisdiction, installment pricing, dispute provisions, and conventional alternatives",
+    "relatedSlugs": [
+      "dollar-hand",
+      "1st-choice-money-center",
+      "ace-cash-express",
+      "net-pay-advance"
+    ]
+  }
+]
