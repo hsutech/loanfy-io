@@ -4098,7 +4098,7 @@ footer .lf-disclosures p.font-semibold{font-size:16px;font-weight:600}
 .zip-entry-form button{background:#087843;color:white;font-weight:700;cursor:pointer}
 .zip-entry-form button:hover{background:#046235}
 .zip-entry-form :focus-visible{outline:3px solid #198655;outline-offset:3px}
-#zip-help{font-size:15px;line-height:1.45;color:#50665c}
+.zip-entry-form p{font-size:15px;line-height:1.45;color:#50665c}
 .lf-apply{min-height:calc(100svh - 72px);display:flex;align-items:center;padding:56px 24px 96px}
 .lf-apply .form-wrap{width:min(100%,560px);margin:auto;min-width:0}
 #omForm,#omForm-wrapper{max-width:100%;margin-inline:auto!important}
@@ -4107,3 +4107,7 @@ footer .lf-disclosures p.font-semibold{font-size:16px;font-weight:600}
  footer .lf-disclosures p{font-size:15px}
  .lf-apply{align-items:flex-start;padding:24px 16px 96px}
 }
+
+.zip-entry-form input{scroll-margin-block:110px}
+main :is(aside,.space-y-6) .zip-entry-form:not(#fcs form){padding:0}
+aside .zip-entry-form :is(button,input){font-size:16px;padding-inline:6px}

@@ -821,11 +821,8 @@
               funding are not guaranteed.
             </p>
             <a
-              href="https://offer.fstconnect.com?aid=505585&amp;acid=9&amp;subid=&amp;x_clickid="
-              target="_blank"
-              rel="noopener noreferrer"
+              href="/check-offers/"
               class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 bg-secondary text-secondary-foreground hover:bg-secondary/80 px-4 py-2 h-12 text-base font-semibold"
-              data-offer-link=""
             >
               Submit a Loan Request
               <svg
@@ -891,52 +888,7 @@
               Loanfy is a matching service, not a lender. Availability
               and terms vary.
             </p>
-            <form
-              class="space-y-3"
-              data-loan-form=""
-              action="https://offer.lendingbuddies.us"
-              method="get"
-            >
-              <input type="hidden" name="aid" value="505585" />
-              <input type="hidden" name="acid" value="3" />
-              <div class="space-y-2">
-                <label for="blog-sidebar-email" class="text-xs font-semibold">
-                  Enter your email to get started
-                </label>
-                <input
-                  type="email"
-                  class="flex w-full rounded-md border px-3 py-2 text-base ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 md:text-sm h-11 border-white/30 bg-white text-slate-900 placeholder:text-slate-500"
-                  id="blog-sidebar-email"
-                  placeholder="your@email.com"
-                  autocomplete="email"
-                  required=""
-                  name="email"
-                />
-              </div>
-              <button
-                class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 bg-secondary text-secondary-foreground hover:bg-secondary/80 px-4 py-2 h-11 w-full font-semibold"
-                type="submit"
-              >
-                Get Started
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  class="lucide lucide-arrow-right ml-2 h-4 w-4"
-                  aria-hidden="true"
-                  focusable="false"
-                >
-                  <path d="M5 12h14"></path>
-                  <path d="m12 5 7 7-7 7"></path>
-                </svg>
-              </button>
-            </form>
+            {% set zipId = "blog-sidebar-zip" %}{% include "zip-entry.njk" %}
             <ul class="space-y-2 pt-1 text-xs opacity-90">
               <li class="flex items-center gap-2">
                 <svg

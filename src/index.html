@@ -88,7 +88,7 @@
               class="absolute -inset-0.5 rounded-2xl bg-gradient-to-r from-primary/20 via-secondary/20 to-primary/20 blur opacity-50"
             ></div>
             <div class="relative space-y-6">
-              <div id="fcs" class="block w-full min-w-0 overflow-hidden"><form class="zip-entry-form" action="/apply/" method="get"><label for="zipCode">What is your ZIP code?</label><input id="zipCode" name="zip" type="text" inputmode="numeric" autocomplete="postal-code" pattern="[0-9]{5}" maxlength="5" placeholder="Enter 5-digit ZIP code" aria-describedby="zip-help" required><button type="submit">Start My Request</button><p id="zip-help">Enter your ZIP code to continue your loan request.</p></form></div>
+              <div id="fcs" class="block w-full min-w-0 overflow-hidden">{% set zipId = "zipCode" %}{% include "zip-entry.njk" %}</div>
             </div>
           </div>
         </div>
@@ -1001,11 +1001,8 @@
             class="bg-white/10 backdrop-blur-sm rounded-2xl p-6 md:p-8 flex flex-col items-center justify-center"
           >
             <a
-              href="https://offer.fstconnect.com?aid=505585&amp;acid=9&amp;subid=&amp;x_clickid="
-              target="_blank"
-              rel="noopener noreferrer"
+              href="#zipCode"
               class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 bg-secondary text-secondary-foreground hover:bg-secondary/80 px-4 py-2 w-full h-12 text-base font-semibold"
-              data-offer-link=""
             >
               Get Started Now
               <svg

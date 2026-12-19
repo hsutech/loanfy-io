@@ -66,52 +66,7 @@
                     In your bank account
                   </p>
                 </div>
-                <form
-                  class="space-y-3"
-                  data-loan-form=""
-                  action="https://offer.lendingbuddies.us"
-                  method="get"
-                >
-                  <input type="hidden" name="aid" value="505585" />
-                  <input type="hidden" name="acid" value="3" />
-                  <div class="space-y-2">
-                    <label for="email-mobile" class="text-sm font-medium">
-                      Enter your email to get started
-                    </label>
-                    <input
-                      type="email"
-                      class="flex w-full rounded-md border border-input px-3 py-2 text-base ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 md:text-sm h-12 bg-background/50"
-                      id="email-mobile"
-                      placeholder="your@email.com"
-                      required=""
-                      name="email"
-                      autocomplete="email"
-                    />
-                  </div>
-                  <button
-                    class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 bg-primary text-primary-foreground hover:bg-primary/90 px-4 py-2 w-full h-12 text-base font-semibold gradient-bg hover:opacity-90 transition-opacity"
-                    type="submit"
-                  >
-                    Start My Request
-                    <svg
-                      xmlns="http://www.w3.org/2000/svg"
-                      width="24"
-                      height="24"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      class="lucide lucide-arrow-right ml-2 h-5 w-5"
-                      aria-hidden="true"
-                      focusable="false"
-                    >
-                      <path d="M5 12h14"></path>
-                      <path d="m12 5 7 7-7 7"></path>
-                    </svg>
-                  </button>
-                </form>
+                {% set zipId = "zip-mobile" %}{% include "zip-entry.njk" %}
                 <div class="flex flex-col items-center gap-2 pt-2">
                   <img
                     src="/assets/badges-mIjn88md.svg"
@@ -154,52 +109,7 @@
                 <h2 class="text-2xl font-bold">Get Your Loan Directly</h2>
                 <p class="text-muted-foreground">In your bank account</p>
               </div>
-              <form
-                class="space-y-3"
-                data-loan-form=""
-                action="https://offer.lendingbuddies.us"
-                method="get"
-              >
-                <input type="hidden" name="aid" value="505585" />
-                <input type="hidden" name="acid" value="3" />
-                <div class="space-y-2">
-                  <label for="email-desktop" class="text-sm font-medium">
-                    Enter your email to get started
-                  </label>
-                  <input
-                    type="email"
-                    class="flex w-full rounded-md border border-input px-3 py-2 text-base ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 md:text-sm h-12 bg-background/50"
-                    id="email-desktop"
-                    placeholder="your@email.com"
-                    required=""
-                    name="email"
-                    autocomplete="email"
-                  />
-                </div>
-                <button
-                  class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 bg-primary text-primary-foreground hover:bg-primary/90 px-4 py-2 w-full h-12 text-base font-semibold gradient-bg hover:opacity-90 transition-opacity"
-                  type="submit"
-                >
-                  Start My Request
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="24"
-                    height="24"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    class="lucide lucide-arrow-right ml-2 h-5 w-5"
-                    aria-hidden="true"
-                    focusable="false"
-                  >
-                    <path d="M5 12h14"></path>
-                    <path d="m12 5 7 7-7 7"></path>
-                  </svg>
-                </button>
-              </form>
+              {% set zipId = "zip-desktop" %}{% include "zip-entry.njk" %}
               <div class="flex flex-col items-center gap-3 pt-4">
                 <img
                   src="/assets/badges-mIjn88md.svg"
@@ -1150,52 +1060,7 @@
         evaluate your full financial profile.
       </p>
       <div class="max-w-md mx-auto">
-        <form
-          class="space-y-3"
-          data-loan-form=""
-          action="https://offer.lendingbuddies.us"
-          method="get"
-        >
-          <input type="hidden" name="aid" value="505585" />
-          <input type="hidden" name="acid" value="3" />
-          <div class="space-y-2">
-            <label for="email-cta" class="text-sm font-medium">
-              Enter your email to get started
-            </label>
-            <input
-              type="email"
-              class="flex w-full rounded-md border border-input px-3 py-2 text-base ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium file:text-foreground placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 md:text-sm h-12 bg-background/50"
-              id="email-cta"
-              placeholder="your@email.com"
-              required=""
-              name="email"
-              autocomplete="email"
-            />
-          </div>
-          <button
-            class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 bg-primary text-primary-foreground hover:bg-primary/90 px-4 py-2 w-full h-12 text-base font-semibold gradient-bg hover:opacity-90 transition-opacity"
-            type="submit"
-          >
-            Start My Request
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              width="24"
-              height="24"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              class="lucide lucide-arrow-right ml-2 h-5 w-5"
-              aria-hidden="true"
-              focusable="false"
-            >
-              <path d="M5 12h14"></path>
-              <path d="m12 5 7 7-7 7"></path>
-            </svg>
-          </button>
-        </form>
+        {% set zipId = "zip-cta" %}{% include "zip-entry.njk" %}
       </div>
     </div>
   </section>
