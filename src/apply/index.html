@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Loan Request | Loanfy</title>
+{% include "lf-top.njk" %}
+<main class="lf-apply" id="main-content">
+  <h1 class="sr-only">Loan request</h1>
+  <div class="form-wrap">
+    <section class="lf-amount" aria-labelledby="amount-heading">
+      <div class="lf-meter"><progress value="0" max="100"></progress>0%</div>
+      <h2 id="amount-heading">How much do you need?</h2>
+      <div class="lf-choices">
+        {% for price in ["$500","$1,000","$2,000","$3,000","$4,000","$5,000"] %}
+        <button type="button">{{ price }}</button>
+        {% endfor %}
+      </div>
+      <p role="status"></p>
+      <button type="button" class="lf-retry" hidden>Try again</button>
+    </section>
+    <div class="lf-provider" aria-label="Loan request form">
+    <script src="https://cdn101.zeroparallel.com/form/run.php?p=B6BF579C21C142E280EEB573FA1D1CDD"></script>
+    </div>
+  </div>
+</main>
+{% include "lf-dark.njk" %}

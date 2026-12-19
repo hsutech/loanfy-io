@@ -1,0 +1,107 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://loanfy.io/blog/loans-like-__PROVIDER_SLUG__#article",
+      "headline": "Loans Like __PROVIDER_NAME__: Companies and Alternatives to Compare",
+      "description": "Looking for loans like __PROVIDER_NAME__? Compare Loanfy' matching service with other named options, then review costs, terms, privacy, and non-loan alternatives.",
+      "datePublished": "2026-07-27",
+      "dateModified": "2026-07-27",
+      "inLanguage": "en-US",
+      "mainEntityOfPage": {
+        "@id": "https://loanfy.io/blog/loans-like-__PROVIDER_SLUG__#webpage"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Loanfy",
+        "url": "https://loanfy.io"
+      },
+      "publisher": {
+        "@id": "https://loanfy.io/#organization"
+      },
+      "image": "https://loanfy.io/assets/loanfy-porch.svg"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://loanfy.io/blog/loans-like-__PROVIDER_SLUG__#webpage",
+      "url": "https://loanfy.io/blog/loans-like-__PROVIDER_SLUG__",
+      "name": "Loans Like __PROVIDER_NAME__: Companies and Alternatives to Compare",
+      "isPartOf": {
+        "@id": "https://loanfy.io/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://loanfy.io/blog/loans-like-__PROVIDER_SLUG__#breadcrumbs"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://loanfy.io/blog/loans-like-__PROVIDER_SLUG__#breadcrumbs",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://loanfy.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://loanfy.io/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Loans Like __PROVIDER_NAME__: Companies and Alternatives to Compare",
+          "item": "https://loanfy.io/blog/loans-like-__PROVIDER_SLUG__"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is Loanfy the same company as __PROVIDER_NAME__?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Loanfy is not affiliated with or endorsed by __PROVIDER_NAME__. Loanfy is a loan-matching marketplace, not a lender, and it does not make credit decisions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Loanfy rank itself above __PROVIDER_NAME__?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. This is not a numbered lender ranking. Loanfy is one research path alongside banks, credit unions, direct lenders, employer programs, and options that do not involve a new loan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I get guaranteed approval for a loan like __PROVIDER_NAME__?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No legitimate comparison can guarantee approval. A lender decides whether to approve a request and sets the amount, APR, fees, term, and other conditions under its own underwriting criteria and applicable law."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I compare besides the monthly payment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Start with the cash you actually receive, APR, every fee, payment dates, and total repayment. Then check late-payment rules, early payoff, collateral, data sharing, and the legal lender's identity."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are the terms for __PROVIDER_NAME__ shown on this page current?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We do not repeat rates, limits, or eligibility rules that may change. Check __PROVIDER_NAME__'s current official disclosures and read the actual agreement offered to you."
+          }
+        }
+      ]
+    }
+  ]
+}

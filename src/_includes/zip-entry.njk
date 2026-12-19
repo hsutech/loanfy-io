@@ -1,0 +1,6 @@
+<form class="zip-entry-form" action="/apply/" method="get">
+<label for="{{ zipId }}">What is your ZIP code?</label>
+<input id="{{ zipId }}" name="zip" type="text" inputmode="numeric" autocomplete="postal-code" pattern="[0-9]{5}" maxlength="5" placeholder="Enter 5-digit ZIP code" aria-describedby="{{ zipId }}-help" required>
+<button type="submit">Start My Request</button>
+<p id="{{ zipId }}-help">Enter your ZIP code to continue your loan request.</p>
+</form>
