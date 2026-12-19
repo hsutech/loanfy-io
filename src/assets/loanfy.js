@@ -10,6 +10,54 @@
     document.addEventListener('click', event => { if (!menu.contains(event.target)) menu.open = false; });
   });
 
+  const panel = document.querySelector('.lf-amount');
+  if (panel) {
+    const host = panel.nextElementSibling;
+    const frame = host.querySelector('iframe[data-portable]');
+    const status = panel.querySelector('[role=status]');
+    const retry = panel.querySelector('.lf-retry');
+    let choice, timer, observer;
+    const stop = () => { observer?.disconnect(); clearTimeout(timer); };
+    const show = () => {
+      if (!panel.isConnected) return stop();
+      let root;
+      try { root = frame ? frame.contentDocument?.body : host; } catch { return; }
+      if (!root) return;
+      const controls = [...root.querySelectorAll('button, [role=button], label, input:not([type=hidden]), select, a, #omForm *')].filter(el => el.getClientRects().length);
+      const amounts = controls.filter(el => /^\$[0-9,]+$/.test(el.textContent.trim()));
+      if (!amounts.length && !controls.some(el => el.matches('input,select,button,[role=button]'))) return;
+      const match = amounts.find(el => el.textContent.trim() === choice);
+      stop();
+      panel.hidden = true;
+      if (match) match.click();
+    };
+    const watch = () => {
+      let root;
+      try { root = frame ? frame.contentDocument?.body : host; } catch { return; }
+      if (!root || panel.hidden) return;
+      observer?.disconnect();
+      observer = new MutationObserver(show);
+      observer.observe(root, {childList:true,subtree:true,attributes:true,characterData:true});
+      show();
+    };
+    if (frame) frame.addEventListener('load', watch);
+    watch();
+    panel.querySelectorAll('.lf-choices button').forEach(button => {
+      button.onclick = () => {
+        choice = button.textContent.trim();
+        panel.querySelectorAll('.lf-choices button').forEach(b => b.setAttribute('aria-pressed',String(b===button)));
+        clearTimeout(timer);
+        retry.hidden = true;
+        status.textContent = 'Connecting to the loan request form…';
+        timer = setTimeout(() => {
+          status.textContent = 'The loan request form could not load. Check your connection and try again. Your request has not been submitted.';
+          retry.hidden = false;
+        }, 5000);
+        show();
+      };
+    });
+    retry.onclick = () => location.reload();
+  }
   const search = document.getElementById('provider-search');
   if (search) {
     const cards = [...document.querySelectorAll('#provider-grid > a')];

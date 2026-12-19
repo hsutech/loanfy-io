@@ -4111,3 +4111,20 @@ footer .lf-disclosures p.font-semibold{font-size:16px;font-weight:600}
 .zip-entry-form input{scroll-margin-block:110px}
 main :is(aside,.space-y-6) .zip-entry-form:not(#fcs form){padding:0}
 aside .zip-entry-form :is(button,input){font-size:16px;padding-inline:6px}
+
+.lf-apply{background:#f6faf8;padding-top:100px}
+.lf-apply .form-wrap{position:relative}
+.lf-amount{max-width:440px;margin:auto;text-align:center;color:#113e2a}
+.lf-amount[hidden],.lf-retry[hidden]{display:none!important}
+.lf-meter{display:flex;align-items:center;gap:12px;font-size:14px;font-weight:600}
+.lf-meter progress{flex:1;min-width:0;height:6px;appearance:none;border:0;border-radius:6px;background:#dce8e1}
+.lf-meter progress::-webkit-progress-bar{background:#dce8e1;border-radius:6px}
+.lf-amount h2{font-size:clamp(22px,4vw,27px);line-height:1.3;margin:24px 0 28px;font-weight:700}
+.lf-choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.lf-choices button{background:white;border:1px solid #d5e7db;border-radius:11px;min-height:66px;font-size:20px;font-weight:600;box-shadow:0 5px 16px #10472c15;cursor:pointer}
+.lf-choices button:is(:hover,:focus-visible,[aria-pressed=true]){background:#087843;color:white}
+.lf-amount [role=status]{margin:20px auto 10px;font-size:16px}
+.lf-retry{color:#08673d;text-decoration:underline;padding:10px}
+.lf-amount:not([hidden]) + .lf-provider{position:absolute;inset:0 0 auto;visibility:hidden;pointer-events:none}
+.lf-provider iframe{border:0;width:100%;display:block}
+@media(max-width:640px){.lf-apply .form-wrap{margin:8vh auto 0}.lf-choices{gap:12px}}
