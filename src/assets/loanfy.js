@@ -102,30 +102,4 @@
     }, { rootMargin: '-120px 0px -65% 0px' });
     sections.forEach(section => observer.observe(section));
   }
-
-  const host = document.getElementById('fcs');
-  if (host) {
-    const engine = document.createElement('script');
-    engine.src = config.integrations.fcs.src;
-    engine.defer = true;
-    Object.assign(engine.dataset, {
-      funnelId: config.integrations.fcs.funnelId,
-      affiliateId: config.integrations.fcs.affiliateId,
-      affiliateCampaign: config.integrations.fcs.affiliateCampaign,
-      targetId: 'fcs', fcsEngine: 'true',
-    });
-    document.body.append(engine);
-    let tries = 0;
-    const timer = setInterval(() => {
-      if (host.shadowRoot) {
-        const style = document.createElement('style');
-        style.id = 'fcs-brand-theme';
-        style.textContent = ':host{color-scheme:only light!important;background:white!important;color:#12392d!important;display:block!important;width:100%!important;max-width:100%!important;overflow:visible}:host,*{box-sizing:border-box;--primary:#006339!important;--ring:#006339!important;--primary-foreground:#fff!important}.step-stack,input,button,select,iframe{min-width:0!important;max-width:100%!important}input,select,textarea{font-size:16px!important;color:#12392d!important;background-color:#fff!important}input::placeholder{color:#506859!important;opacity:1!important}button{white-space:normal!important;overflow-wrap:anywhere}@media(max-width:640px){.step-stack{width:100%!important}}';
-        host.shadowRoot.append(style);
-        clearInterval(timer);
-      }
-      if (++tries > 100) clearInterval(timer);
-    }, 100);
-  }
-
 })();
