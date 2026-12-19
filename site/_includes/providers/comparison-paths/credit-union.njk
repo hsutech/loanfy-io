@@ -1,0 +1,256 @@
+<section id="comparison-paths" class="scroll-mt-28 border-t border-border/70 pt-12">
+  <h2 class="mb-6 mt-0 flex items-start gap-3 text-2xl font-bold leading-tight sm:gap-4 sm:text-[1.75rem]">
+    <span
+      class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-primary/10 text-base font-bold text-primary sm:h-10 sm:w-10 sm:text-lg"
+    >
+      4
+    </span>
+    <span class="pt-1 sm:pt-1.5">Companies and options to compare with {{ provider.name }}</span>
+  </h2>
+  <p>
+    Searchers usually want real names, so the table starts with Monroe Car Loans and then shows {{
+    provider.name }} and several related companies. The order is editorial, not a claim that one option has
+    the lowest cost or is right for everyone.
+  </p>
+  <div class="not-prose my-8">
+    <div class="hidden overflow-hidden rounded-2xl border border-border bg-card shadow-sm md:block">
+      <table class="w-full table-fixed text-left text-sm">
+        <caption class="sr-only">
+          Monroe Car Loans, {{ provider.name }}, and other companies to research
+        </caption>
+        <thead class="bg-slate-100 text-slate-900">
+          <tr>
+            <th scope="col" class="w-[26%] px-5 py-4 font-semibold">Company or service</th>
+            <th scope="col" class="w-[34%] px-5 py-4 font-semibold">How it fits</th>
+            <th scope="col" class="w-[40%] px-5 py-4 font-semibold">What to check</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-border">
+          <tr class="bg-primary/5">
+            <th scope="row" class="px-5 py-5 align-top font-semibold leading-6 text-foreground">
+              Monroe Car Loans
+              <span
+                class="mt-2 block w-fit rounded-full bg-primary/10 px-2.5 py-1 text-[0.65rem] font-bold uppercase tracking-wider text-primary"
+              >
+                Our service
+              </span>
+            </th>
+            <td class="px-5 py-5 align-top leading-6 text-muted-foreground">
+              <span class="mb-1 block font-semibold text-foreground">Marketplace and matching service</span>
+              A free request service that may connect you with lenders and lending partners in its network.
+            </td>
+            <td class="px-5 py-5 align-top leading-6 text-muted-foreground">
+              Monroe Car Loans is not a lender. A responding partner decides approval, APR, fees, terms, and
+              funding.
+            </td>
+          </tr>
+          <tr class="bg-slate-50/70">
+            <th scope="row" class="px-5 py-5 align-top font-semibold leading-6 text-foreground">
+              {{ provider.name }}
+            </th>
+            <td class="px-5 py-5 align-top leading-6 text-muted-foreground">
+              <span class="mb-1 block font-semibold text-foreground">The provider you searched</span>
+              Use {{ provider.name }}'s current disclosures as the starting point for an apples-to-apples
+              comparison.
+            </td>
+            <td class="px-5 py-5 align-top leading-6 text-muted-foreground">Verify {{ provider.angle }}.</td>
+          </tr>
+          <tr class="bg-white">
+            <th scope="row" class="px-5 py-5 align-top font-semibold leading-6 text-foreground">
+              <a
+                class="text-primary underline-offset-4 hover:underline"
+                href="/blog/loans-like-{{ related[0].slug }}/"
+              >
+                {{ related[0].name }}
+              </a>
+            </th>
+            <td class="px-5 py-5 align-top leading-6 text-muted-foreground">
+              <span class="mb-1 block font-semibold text-foreground">Another company to research</span>
+              A named option in the wider credit-union borrowing category. Products and availability may
+              differ.
+            </td>
+            <td class="px-5 py-5 align-top leading-6 text-muted-foreground">
+              Review {{ related[0].angle }}.
+            </td>
+          </tr>
+          <tr class="bg-slate-50/70">
+            <th scope="row" class="px-5 py-5 align-top font-semibold leading-6 text-foreground">
+              <a
+                class="text-primary underline-offset-4 hover:underline"
+                href="/blog/loans-like-{{ related[1].slug }}/"
+              >
+                {{ related[1].name }}
+              </a>
+            </th>
+            <td class="px-5 py-5 align-top leading-6 text-muted-foreground">
+              <span class="mb-1 block font-semibold text-foreground">Another company to research</span>
+              A named option in the wider credit-union borrowing category. Products and availability may
+              differ.
+            </td>
+            <td class="px-5 py-5 align-top leading-6 text-muted-foreground">
+              Review {{ related[1].angle }}.
+            </td>
+          </tr>
+          <tr class="bg-white">
+            <th scope="row" class="px-5 py-5 align-top font-semibold leading-6 text-foreground">
+              <a
+                class="text-primary underline-offset-4 hover:underline"
+                href="/blog/loans-like-{{ related[2].slug }}/"
+              >
+                {{ related[2].name }}
+              </a>
+            </th>
+            <td class="px-5 py-5 align-top leading-6 text-muted-foreground">
+              <span class="mb-1 block font-semibold text-foreground">Another company to research</span>
+              A named option in the wider credit-union borrowing category. Products and availability may
+              differ.
+            </td>
+            <td class="px-5 py-5 align-top leading-6 text-muted-foreground">
+              Review {{ related[2].angle }}.
+            </td>
+          </tr>
+          <tr class="bg-slate-50/70">
+            <th scope="row" class="px-5 py-5 align-top font-semibold leading-6 text-foreground">
+              <a
+                class="text-primary underline-offset-4 hover:underline"
+                href="/blog/loans-like-{{ related[3].slug }}/"
+              >
+                {{ related[3].name }}
+              </a>
+            </th>
+            <td class="px-5 py-5 align-top leading-6 text-muted-foreground">
+              <span class="mb-1 block font-semibold text-foreground">Another company to research</span>
+              A named option in the wider credit-union borrowing category. Products and availability may
+              differ.
+            </td>
+            <td class="px-5 py-5 align-top leading-6 text-muted-foreground">
+              Review {{ related[3].angle }}.
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="space-y-4 md:hidden">
+      <section class="rounded-2xl border p-5 shadow-sm border-primary/30 bg-primary/5">
+        <p class="mb-3 text-xs font-semibold uppercase tracking-[0.14em] text-primary">Option 1</p>
+        <h3 class="text-lg font-bold leading-snug text-foreground">Monroe Car Loans</h3>
+        <p class="mt-2 text-xs font-semibold uppercase tracking-wider text-foreground">
+          Marketplace and matching service
+        </p>
+        <p class="mt-3 text-sm leading-6 text-muted-foreground">
+          A free request service that may connect you with lenders and lending partners in its network.
+        </p>
+        <div class="mt-4 rounded-xl bg-muted/70 p-4">
+          <p class="text-xs font-semibold uppercase tracking-wider text-foreground">What to check</p>
+          <p class="mt-2 text-sm leading-6 text-muted-foreground">
+            Monroe Car Loans is not a lender. A responding partner decides approval, APR, fees, terms, and
+            funding.
+          </p>
+        </div>
+      </section>
+      <section class="rounded-2xl border p-5 shadow-sm border-border bg-card">
+        <p class="mb-3 text-xs font-semibold uppercase tracking-[0.14em] text-primary">Option 2</p>
+        <h3 class="text-lg font-bold leading-snug text-foreground">{{ provider.name }}</h3>
+        <p class="mt-2 text-xs font-semibold uppercase tracking-wider text-foreground">
+          The provider you searched
+        </p>
+        <p class="mt-3 text-sm leading-6 text-muted-foreground">
+          Use {{ provider.name }}'s current disclosures as the starting point for an apples-to-apples
+          comparison.
+        </p>
+        <div class="mt-4 rounded-xl bg-muted/70 p-4">
+          <p class="text-xs font-semibold uppercase tracking-wider text-foreground">What to check</p>
+          <p class="mt-2 text-sm leading-6 text-muted-foreground">Verify {{ provider.angle }}.</p>
+        </div>
+      </section>
+      <section class="rounded-2xl border p-5 shadow-sm border-border bg-card">
+        <p class="mb-3 text-xs font-semibold uppercase tracking-[0.14em] text-primary">Option 3</p>
+        <h3 class="text-lg font-bold leading-snug text-foreground">
+          <a
+            class="text-primary underline-offset-4 hover:underline"
+            href="/blog/loans-like-{{ related[0].slug }}/"
+          >
+            {{ related[0].name }}
+          </a>
+        </h3>
+        <p class="mt-2 text-xs font-semibold uppercase tracking-wider text-foreground">
+          Another company to research
+        </p>
+        <p class="mt-3 text-sm leading-6 text-muted-foreground">
+          A named option in the wider credit-union borrowing category. Products and availability may differ.
+        </p>
+        <div class="mt-4 rounded-xl bg-muted/70 p-4">
+          <p class="text-xs font-semibold uppercase tracking-wider text-foreground">What to check</p>
+          <p class="mt-2 text-sm leading-6 text-muted-foreground">Review {{ related[0].angle }}.</p>
+        </div>
+      </section>
+      <section class="rounded-2xl border p-5 shadow-sm border-border bg-card">
+        <p class="mb-3 text-xs font-semibold uppercase tracking-[0.14em] text-primary">Option 4</p>
+        <h3 class="text-lg font-bold leading-snug text-foreground">
+          <a
+            class="text-primary underline-offset-4 hover:underline"
+            href="/blog/loans-like-{{ related[1].slug }}/"
+          >
+            {{ related[1].name }}
+          </a>
+        </h3>
+        <p class="mt-2 text-xs font-semibold uppercase tracking-wider text-foreground">
+          Another company to research
+        </p>
+        <p class="mt-3 text-sm leading-6 text-muted-foreground">
+          A named option in the wider credit-union borrowing category. Products and availability may differ.
+        </p>
+        <div class="mt-4 rounded-xl bg-muted/70 p-4">
+          <p class="text-xs font-semibold uppercase tracking-wider text-foreground">What to check</p>
+          <p class="mt-2 text-sm leading-6 text-muted-foreground">Review {{ related[1].angle }}.</p>
+        </div>
+      </section>
+      <section class="rounded-2xl border p-5 shadow-sm border-border bg-card">
+        <p class="mb-3 text-xs font-semibold uppercase tracking-[0.14em] text-primary">Option 5</p>
+        <h3 class="text-lg font-bold leading-snug text-foreground">
+          <a
+            class="text-primary underline-offset-4 hover:underline"
+            href="/blog/loans-like-{{ related[2].slug }}/"
+          >
+            {{ related[2].name }}
+          </a>
+        </h3>
+        <p class="mt-2 text-xs font-semibold uppercase tracking-wider text-foreground">
+          Another company to research
+        </p>
+        <p class="mt-3 text-sm leading-6 text-muted-foreground">
+          A named option in the wider credit-union borrowing category. Products and availability may differ.
+        </p>
+        <div class="mt-4 rounded-xl bg-muted/70 p-4">
+          <p class="text-xs font-semibold uppercase tracking-wider text-foreground">What to check</p>
+          <p class="mt-2 text-sm leading-6 text-muted-foreground">Review {{ related[2].angle }}.</p>
+        </div>
+      </section>
+      <section class="rounded-2xl border p-5 shadow-sm border-border bg-card">
+        <p class="mb-3 text-xs font-semibold uppercase tracking-[0.14em] text-primary">Option 6</p>
+        <h3 class="text-lg font-bold leading-snug text-foreground">
+          <a
+            class="text-primary underline-offset-4 hover:underline"
+            href="/blog/loans-like-{{ related[3].slug }}/"
+          >
+            {{ related[3].name }}
+          </a>
+        </h3>
+        <p class="mt-2 text-xs font-semibold uppercase tracking-wider text-foreground">
+          Another company to research
+        </p>
+        <p class="mt-3 text-sm leading-6 text-muted-foreground">
+          A named option in the wider credit-union borrowing category. Products and availability may differ.
+        </p>
+        <div class="mt-4 rounded-xl bg-muted/70 p-4">
+          <p class="text-xs font-semibold uppercase tracking-wider text-foreground">What to check</p>
+          <p class="mt-2 text-sm leading-6 text-muted-foreground">Review {{ related[3].angle }}.</p>
+        </div>
+      </section>
+    </div>
+  </div>
+  <p>
+    Compare the credit-union offer with a community bank, another eligible credit union, a verified direct
+    lender, and a marketplace result.
+  </p>
+</section>
