@@ -7,3 +7,22 @@
 /demo/ /check-offers/ 301
 /apply-for-a-loan/ /check-offers/ 302
 /contact-us/ /contact/ 302
+
+/faq/ /questions/ 302
+/disclosures/ /disclaimer/ 302
+/responsible-borrowing/ /lending-policy/ 302
+/text-messaging-terms/ /e-consent/ 302
+/text-message-policy/ /e-consent/ 302
+/privacy/ /privacy-policy/ 302
+/terms/ /terms-of-use/ 302
+/about/ /about-us/ 302
+/company-history/ /about-us/ 302
+/rates-and-terms/ /rates-and-fees/ 302
+/installment-loans/ /personal-loans/ 302
+/payday-loans/ /short-term-loans/ 302
+/payday-loans/lexington-ky/ /short-term-loans/ 302
+/payday-loans/louisville-ky/ /short-term-loans/ 302
+/payday-loans/bowling-green-ky/ /short-term-loans/ 302
+/payday-loans/owensboro-ky/ /short-term-loans/ 302
+/payday-loans/covington-ky/ /short-term-loans/ 302
+/payday-loans/richmond-ky/ /short-term-loans/ 302

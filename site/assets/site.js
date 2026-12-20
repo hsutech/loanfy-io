@@ -13,7 +13,7 @@
   const panel = document.querySelector('.lf-amount');
   if(panel && !panel.nextElementSibling.querySelector('script')) panel.querySelectorAll('.lf-choices button').forEach(button=>button.onclick=()=>{
     panel.querySelectorAll('.lf-choices button').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
-    panel.querySelector('[role=status]').textContent=button.textContent.trim()+' selected. Applications are not open on this site.';
+    panel.querySelector('[role=status]').textContent=button.textContent.trim()+' selected.';
   });
   else if (panel) {
     const host = panel.nextElementSibling;

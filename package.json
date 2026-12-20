@@ -1,13 +1,15 @@
 {
-  "name": "loanfy-io",
+  "name": "cumberlandfinance-com",
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "eleventy",
+    "build": "APPLICATION_DOMAIN=cumberlandfinance.com eleventy",
     "dev": "eleventy --serve --watch",
-    "start": "eleventy --serve --watch"
+    "start": "eleventy --serve --watch",
+    "build:preview": "eleventy"
   },
   "dependencies": {
     "@11ty/eleventy": "^3.1.2"
   }
 }
+
