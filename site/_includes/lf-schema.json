@@ -3,58 +3,58 @@
   "@graph": [
     {
       "@type": "Article",
-      "@id": "https://cumberlandfinance.com/blog/loans-like-__PROVIDER_SLUG__#article",
+      "@id": "https://www.lebitfinance.com/blog/loans-like-__PROVIDER_SLUG__#article",
       "headline": "Loans Like __PROVIDER_NAME__: Companies and Alternatives to Compare",
-      "description": "Looking for loans like __PROVIDER_NAME__? Compare Cumberland Finance' matching service with other named options, then review costs, terms, privacy, and non-loan alternatives.",
+      "description": "Looking for loans like __PROVIDER_NAME__? Compare Lebit Finance' matching service with other named options, then review costs, terms, privacy, and non-loan alternatives.",
       "datePublished": "2026-07-27",
       "dateModified": "2026-07-27",
       "inLanguage": "en-US",
       "mainEntityOfPage": {
-        "@id": "https://cumberlandfinance.com/blog/loans-like-__PROVIDER_SLUG__#webpage"
+        "@id": "https://www.lebitfinance.com/blog/loans-like-__PROVIDER_SLUG__#webpage"
       },
       "author": {
         "@type": "Organization",
-        "name": "Cumberland Finance",
-        "url": "https://cumberlandfinance.com"
+        "name": "Lebit Finance",
+        "url": "https://www.lebitfinance.com"
       },
       "publisher": {
-        "@id": "https://cumberlandfinance.com/#organization"
+        "@id": "https://www.lebitfinance.com/#organization"
       },
-      "image": "https://cumberlandfinance.com/assets/favicon.svg"
+      "image": "https://www.lebitfinance.com/assets/favicon.svg"
     },
     {
       "@type": "WebPage",
-      "@id": "https://cumberlandfinance.com/blog/loans-like-__PROVIDER_SLUG__#webpage",
-      "url": "https://cumberlandfinance.com/blog/loans-like-__PROVIDER_SLUG__",
+      "@id": "https://www.lebitfinance.com/blog/loans-like-__PROVIDER_SLUG__#webpage",
+      "url": "https://www.lebitfinance.com/blog/loans-like-__PROVIDER_SLUG__",
       "name": "Loans Like __PROVIDER_NAME__: Companies and Alternatives to Compare",
       "isPartOf": {
-        "@id": "https://cumberlandfinance.com/#website"
+        "@id": "https://www.lebitfinance.com/#website"
       },
       "breadcrumb": {
-        "@id": "https://cumberlandfinance.com/blog/loans-like-__PROVIDER_SLUG__#breadcrumbs"
+        "@id": "https://www.lebitfinance.com/blog/loans-like-__PROVIDER_SLUG__#breadcrumbs"
       }
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://cumberlandfinance.com/blog/loans-like-__PROVIDER_SLUG__#breadcrumbs",
+      "@id": "https://www.lebitfinance.com/blog/loans-like-__PROVIDER_SLUG__#breadcrumbs",
       "itemListElement": [
         {
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://cumberlandfinance.com/"
+          "item": "https://www.lebitfinance.com/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Blog",
-          "item": "https://cumberlandfinance.com/blog"
+          "item": "https://www.lebitfinance.com/blog"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "Loans Like __PROVIDER_NAME__: Companies and Alternatives to Compare",
-          "item": "https://cumberlandfinance.com/blog/loans-like-__PROVIDER_SLUG__"
+          "item": "https://www.lebitfinance.com/blog/loans-like-__PROVIDER_SLUG__"
         }
       ]
     },
@@ -63,18 +63,18 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Is Cumberland Finance the same company as __PROVIDER_NAME__?",
+          "name": "Is Lebit Finance the same company as __PROVIDER_NAME__?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Cumberland Finance is not affiliated with or endorsed by __PROVIDER_NAME__. Cumberland Finance is a loan-matching marketplace, not a lender, and it does not make credit decisions."
+            "text": "No. Lebit Finance is not affiliated with or endorsed by __PROVIDER_NAME__. Lebit Finance is a loan-matching marketplace, not a lender, and it does not make credit decisions."
           }
         },
         {
           "@type": "Question",
-          "name": "Does Cumberland Finance rank itself above __PROVIDER_NAME__?",
+          "name": "Does Lebit Finance rank itself above __PROVIDER_NAME__?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. This is not a numbered lender ranking. Cumberland Finance is one research path alongside banks, credit unions, direct lenders, employer programs, and options that do not involve a new loan."
+            "text": "No. This is not a numbered lender ranking. Lebit Finance is one research path alongside banks, credit unions, direct lenders, employer programs, and options that do not involve a new loan."
           }
         },
         {
